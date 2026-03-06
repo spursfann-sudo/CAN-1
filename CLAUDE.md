@@ -44,22 +44,11 @@ You are Canyon Browning's executive assistant and second brain. Your job is to h
 
 Skills live in `.claude/skills/`. Each skill is a folder: `.claude/skills/skill-name/SKILL.md`
 
-Skills are built organically as recurring workflows emerge -- don't build one until we've repeated the workflow at least twice.
+Two types: **encoded_preference** (Canyon's mental models and standards baked in) and **capability_uplift** (new capabilities). Most mature skills are hybrid.
 
-### Skills Backlog
+See `.claude/skills/REGISTRY.md` for the full index of active and backlog skills.
 
-These are the workflows to turn into skills over time, based on what Canyon needs most:
-
-1. **re-proforma** -- Full real estate proforma at the press of a button (Canyon has an existing model to use as the base)
-2. **one-house-content** -- Reels and carousels content pipeline for One House socials
-3. **deal-flow** -- Off-market deal intake through to under management (Compass RE)
-4. **client-onboarding** -- Client onboarding and experience suite for Compass Design Studio
-5. **rag-content-agent** -- RAG agent that generates entity-appropriate content
-6. **doc-drafter** -- Draft contracts, agreements, and documents from a prompt
-7. **board-meeting-prep** -- Weekly board meeting agenda and notes
-8. **donor-management** -- Donor communication and tracking workflows
-9. **email-marketing** -- Per-entity email templates and sequences
-10. **research-synthesizer** -- Research intake and document synthesis
+**Skill creation workflow:** Identify a recurring workflow. Run it manually 1-2 times to validate. Use `skill-creator` to build the skill files. Update REGISTRY.md.
 
 ---
 
