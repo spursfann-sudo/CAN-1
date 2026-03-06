@@ -41,6 +41,10 @@ Trigger this skill whenever Canyon:
 - v3: Commercial renovation / Owner's Rep (add to `model/deal-types.md` when ready)
 
 ## Notes
+- Always ask which scenario to model (Flip, BRRRR/Hold, or both). If Canyon doesn't know, run both.
 - Always flag assumptions explicitly -- Canyon knows the numbers, don't hide inputs
 - Tone: dry, empirical (per `.claude/rules/real-estate.md`)
-- If data is missing, ask for it before running -- don't guess on purchase price or renovation cost
+- Never guess on purchase price or renovation cost -- ask if missing
+- Carry costs are real inputs, not defaults. Ask for them or use the research skill when available.
+- Go/no-go threshold for flips: 20% profit margin. Always show PASS / FAIL.
+- Primary metric: cash-on-cash return. Always display it prominently.
